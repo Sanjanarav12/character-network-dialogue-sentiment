@@ -1,0 +1,9 @@
+# .gitignore
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+*.xlsx
+*.json
+*.pt
+*.pkl
+.env
